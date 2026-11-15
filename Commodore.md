@@ -1,5 +1,5 @@
 # Commodore C64 VIC20 and Pet page (Untested)
-This file contains the connection and keyboard info for the Commodore C64 and VIC 20. This code has not been tested. There will also need to be an additonal wedge to trip the reset line connected to H6-7,8.
+This file contains the connection and keyboard info for the Commodore C64 and VIC 20. This code has been tested on a VIC-20. There will also need to be an additonal wedge to trip the reset line connected to H6-7,8.
 
 ## VIC-20
 
